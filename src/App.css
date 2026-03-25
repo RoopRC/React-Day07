@@ -1,0 +1,11 @@
+.app {
+  text-align: center;
+  color: azure;
+}
+
+.book-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

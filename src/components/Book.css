@@ -1,0 +1,74 @@
+/* Book.css */
+
+.book-card {
+  width: 260px;
+  background: #100f0f;
+  color: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(171, 157, 157, 0.275);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hover effect */
+.book-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(230, 7, 118, 0.894);
+}
+
+/* Book Title */
+.book-card h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #d0a404;
+}
+
+/* Image styling */
+.book-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.book-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Text styling */
+.book-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Price styling */
+.book-card p:nth-child(4) {
+  font-weight: bold;
+  font-size: 16px;
+  color: #00e676;
+}
+
+/* Status badges */
+.expensive {
+  background: #ff1744;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.affordable {
+  background: #00c853;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+}
